@@ -1,0 +1,3 @@
+experiment,best_val_macro_f1,best_epoch,final_epoch
+baseline_efficientnet_b0,0.6093,10,10
+smoke_test,0.0,1,2
